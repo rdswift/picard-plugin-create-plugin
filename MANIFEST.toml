@@ -1,4 +1,5 @@
 uuid = "0d44fd69-3241-4315-b5ec-aa87304e4c1b"
+interfaces = ["qt-gui"]
 name = "Create Local Plugin"
 authors = ["Bob Swift"]
 description = "This plugin assists in the creation of a local plugin by preparing the plugin framework files and git repository."
